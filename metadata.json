@@ -1,0 +1,6 @@
+{
+  "name": "Commonplace",
+  "description": "Editorial quote generator and archival commonplace book with external API integration and persistent SQLite history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
